@@ -303,14 +303,14 @@ p {
 
 /* 4. Utility Components */
 .container {
-    max-width: 1180px;
+    max-width: 1880px;
     margin: 0 auto;
     padding: 0 2rem;
 }
 
 @media (min-width: 1440px) {
     .container {
-        max-width: 1240px;
+        max-width: 1880px;
     }
 }
 

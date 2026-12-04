@@ -1,4 +1,17 @@
 document.addEventListener('DOMContentLoaded', () => {
+    document.querySelectorAll('.section-toggle-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+            const body = document.getElementById(btn.dataset.collapseTarget);
+            if (!body) return;
+            const expanded = btn.getAttribute('aria-expanded') === 'true';
+            body.hidden = expanded;
+            btn.setAttribute('aria-expanded', String(!expanded));
+            btn.innerHTML = expanded
+                ? 'Show section <i class="fa fa-angle-up" aria-hidden="true"></i>'
+                : 'Hide section <i class="fa fa-angle-up" aria-hidden="true"></i>';
+        });
+    });
+
     fetch('js/data.json')
         .then(response => response.json())
         .then(data => {
