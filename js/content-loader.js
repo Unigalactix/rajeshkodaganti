@@ -363,7 +363,7 @@ function renderVolunteering(volunteering) {
             </div>
             <div class="browser-content">
                 <span class="card-role">${item.role}</span>
-                <h3>${item.name}</h3>
+                <h3>${item.url ? `<a href="${item.url}" target="_blank" rel="noopener noreferrer">${item.name}</a>` : item.name}</h3>
                 <span class="card-date">${formatPeriod(item.startDate, item.endDate)}${item.location ? ` • ${item.location}` : ''}</span>
                 <p>${item.summary}</p>
                 ${highlights}
