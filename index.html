@@ -107,6 +107,7 @@
                 <li><a href="#experience">Experience</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#recommendations">Recommendations</a></li>
                 <li class="more-menu">
                     <details class="more-menu-dropdown">
                         <summary class="more-toggle" aria-haspopup="true" aria-expanded="false">
@@ -492,9 +493,30 @@
         </div>
     </section>
 
+    <!-- Recommendations Section (Dynamic) -->
+    <section id="recommendations" class="section">
+        <div class="container">
+            <span class="section-eyebrow">08 / Kind words</span>
+            <h2>What collaborators say.</h2>
+            <p class="section-intro">Recommendations from people I have built with, as written on LinkedIn.</p>
+            <div id="recommendations-grid" class="recommendations-grid" aria-live="polite"></div>
+        </div>
+        <style>
+            .recommendations-grid { display: grid; gap: 1.5rem; margin-top: 2rem; }
+            .rec-card { background: var(--bg-card); border: 1px solid rgba(255,255,255,0.08); border-radius: 14px; padding: 2rem; }
+            .rec-card blockquote { margin: 0; font-size: 1.02rem; line-height: 1.7; }
+            .rec-card blockquote p { margin: 0 0 1rem; }
+            .rec-card blockquote p:last-child { margin-bottom: 0; }
+            .rec-meta { margin-top: 1.5rem; display: flex; flex-direction: column; gap: 0.15rem; }
+            .rec-name { font-weight: 700; font-size: 1.05rem; }
+            .rec-headline { color: var(--accent-green, #7ee2a8); font-size: 0.92rem; }
+            .rec-sub { opacity: 0.65; font-size: 0.85rem; }
+        </style>
+    </section>
+
     <section id="worlds" class="section">
         <div class="container">
-            <span class="section-eyebrow">08 / Beyond engineering</span>
+            <span class="section-eyebrow">09 / Beyond engineering</span>
             <h2>There are other worlds here.</h2>
             <p class="section-intro">Stories to get lost in. Tools to get things done. A few ideas that refuse to fit in a box.</p>
             <div class="realm-grid">
@@ -770,7 +792,7 @@
     <script src="js/nav-dropdown.js?v=6" defer></script>
     <script src="js/scripts.js?v=7" defer></script>
     <script src="js/modal-manager.js?v=6" defer></script>
-    <script src="js/content-loader.js?v=7" defer></script>
+    <script src="js/content-loader.js?v=8" defer></script>
     <script src="js/chatbot.js?v=6" defer></script>
 
 </body>

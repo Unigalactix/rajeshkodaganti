@@ -1,7 +1,7 @@
 {
   "basics": {
     "name": "Rajesh Kodaganti",
-    "label": "a Software Development Engineer",
+    "label": "an AI Software Engineer",
     "email": "rajeshkodaganti.work@gmail.com",
     "phone": "(747) 366-0793",
     "summary": "Software Development Engineer with a Master of Science in Computer Engineering and hands-on experience designing and building scalable, distributed, cloud-native systems in Python. Skilled in object-oriented design, microservices, REST API orchestration, CI/CD, production monitoring and troubleshooting, RAG, document processing, and secure infrastructure as code.",
@@ -95,11 +95,11 @@
     {
       "id": "qikcell",
       "name": "QikCell by tickioT",
-      "position": "Assistant to Solutions Engineer",
+      "position": "Software Engineer",
       "location": "Los Angeles, California",
       "startDate": "2025-01",
       "endDate": "2025-05",
-      "summary": "Supported client field trials and developed Python-based IoT demonstrations for AI-enhanced engineering use cases.",
+      "summary": "Translated antenna/PCB hardware constraints into AI software requirements and built Python-driven IoT demonstrations for predictive maintenance and operational efficiency.",
       "technologies": [
         "Python",
         "IoT",
@@ -107,8 +107,8 @@
         "Predictive Maintenance"
       ],
       "highlights": [
-        "Served as the primary technical liaison for client field trials, bridging antenna and PCB hardware constraints with AI software requirements",
-        "Customized IoT demonstrations using Python to simulate client use cases and showcase AI-enhanced signal processing, predictive maintenance, and operational efficiency"
+        "Client field trials kept hitting gaps between hardware limits and software expectations; translated antenna/PCB hardware constraints into AI software requirements for the IoT product software",
+        "Developed Python scripts to simulate client use cases and prototype IoT product behavior, building the demonstrations of AI-driven analytics used for predictive maintenance and operational efficiency"
       ]
     },
     {
@@ -473,6 +473,72 @@
     }
   ],
   "certificates": [
+    {
+      "name": "Building AI Agents",
+      "issuer": "MongoDB",
+      "date": "Nov 2026",
+      "source": "nonLinkedIn"
+    },
+    {
+      "name": "LangSmith Fleet",
+      "issuer": "LangChain",
+      "date": "Nov 2026",
+      "source": "nonLinkedIn"
+    },
+    {
+      "name": "Quickstart: LangChain Essentials",
+      "issuer": "LangChain",
+      "date": "Nov 2026",
+      "source": "nonLinkedIn"
+    },
+    {
+      "name": "Claude Platform 101",
+      "issuer": "Anthropic",
+      "date": "Nov 2026",
+      "source": "nonLinkedIn"
+    },
+    {
+      "name": "Claude for people in human-agent teams",
+      "issuer": "Anthropic",
+      "date": "Nov 2026",
+      "source": "nonLinkedIn"
+    },
+    {
+      "name": "Ubuntu Linux Professional Certificate",
+      "issuer": "Ubuntu",
+      "date": "Oct 2026",
+      "source": "nonLinkedIn"
+    },
+    {
+      "name": "Ubuntu Operating System Basics",
+      "issuer": "Ubuntu",
+      "date": "Oct 2026",
+      "source": "nonLinkedIn"
+    },
+    {
+      "name": "Building Generative AI Apps by Talking to Your Data",
+      "issuer": "Snowflake",
+      "date": "Oct 2026",
+      "source": "nonLinkedIn"
+    },
+    {
+      "name": "Introduction to Generative AI for the Data Analyst",
+      "issuer": "Snowflake",
+      "date": "Oct 2026",
+      "source": "nonLinkedIn"
+    },
+    {
+      "name": "Introduction to Snowflake for Developers and Data Professionals",
+      "issuer": "Snowflake",
+      "date": "Oct 2026",
+      "source": "nonLinkedIn"
+    },
+    {
+      "name": "Learning Linux Command Line",
+      "issuer": "LinkedIn",
+      "date": "Oct 2026",
+      "source": "linkedIn"
+    },
     {
       "name": "Generative AI Professional Certificate by Snowflake",
       "issuer": "Snowflake",
@@ -1173,6 +1239,27 @@
       "date": "Jun 2025",
       "url": "https://www.linkedin.com/learning/certificates/8d460621f56a8c851f4e5e15a7b0eda5952ecab6c1733e6f9658eb88fa2e3826/",
       "source": "linkedIn"
+    },
+    {
+      "name": "Responsible Use of GitHub Copilot",
+      "issuer": "LinkedIn",
+      "date": "Jul 2025",
+      "source": "linkedIn"
+    },
+    {
+      "name": "Foundations of Azure AI Concepts and Workloads",
+      "issuer": "LinkedIn",
+      "date": "Jul 2025",
+      "source": "linkedIn"
+    }
+  ],
+  "recommendations": [
+    {
+      "name": "Aleksandr Golubev",
+      "headline": "AI Engineer | Agentic Workflows, RAG, LLM Evaluation | Building production-grade AI systems that ship",
+      "date": "November 30, 2026",
+      "relationship": "Worked with Rajesh on the same team",
+      "text": "I had the pleasure of working with Rajesh on building an agentic AI assistant for a Microsoft account, where he served as a tech lead for the team. Rajesh quickly proved himself a deeply capable engineer and a thoughtful leader.\n\nTechnical strength. Rajesh has a rare combination of breadth and depth across the modern AI stack. He designed and built a sophisticated multi-agent system from scratch — a crew of specialized agents handling search, planning, and research workflows for a complex enterprise account. The architecture was well-conceived: clear separation of concerns, sensible fallbacks, and careful attention to how the agents would behave in production. Beyond the multi-agent design, Rajesh had a strong grasp of LLM evaluation, prompt engineering, and the practical details that make the difference between a demo and a system real customers can rely on.\n\nLeadership and collaboration. As tech lead, Rajesh set the technical direction for the team and did so with clarity and generosity. He ran design reviews that raised the quality bar without slowing things down, and he was the person others turned to when a hard problem showed up. He communicated well with stakeholders — translating ambiguous product requirements into concrete technical solutions. He listened carefully, asked the right questions, and pushed back constructively when a simpler or safer path existed. His code reviews were thorough and educational; junior engineers on the team grew noticeably under his mentorship.\n\nReliability. Rajesh consistently delivered. In a fast-moving engagement with shifting priorities, he was the engineer I could count on to turn a vague brief into a working system, test it properly, and flag risks early. He took ownership end-to-end — from architecture through deployment and iteration based on user feedback — and treated production quality as a first-class concern.\n\nWhat sets Rajesh apart is not any single skill, but the combination: he can design a complex agentic system, lead a team through building it, and still stay close enough to the details to catch problems early. He would be a valuable contributor to any team or project requiring thoughtful engineering"
     }
   ]
 }

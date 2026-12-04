@@ -9,6 +9,7 @@ document.addEventListener('DOMContentLoaded', () => {
             renderExperience(data.work);
             renderProjects(data.projects);
             renderCertifications(data.certificates);
+            renderRecommendations(data.recommendations);
             renderBuildLogs(data.projects, data.work);
             renderActivityDashboard(data);
         })
@@ -339,6 +340,47 @@ function getCaseStudyCopy(project) {
         approach: second,
         impact: third || first
     };
+}
+
+function renderRecommendations(recommendations) {
+    const container = document.getElementById('recommendations-grid');
+    if (!container || !Array.isArray(recommendations)) return;
+
+    recommendations.forEach(rec => {
+        const card = document.createElement('article');
+        card.className = 'rec-card';
+
+        const quote = document.createElement('blockquote');
+        String(rec.text || '').split(/\n\s*\n/).forEach(par => {
+            const p = document.createElement('p');
+            p.textContent = par.trim();
+            quote.appendChild(p);
+        });
+        card.appendChild(quote);
+
+        const meta = document.createElement('div');
+        meta.className = 'rec-meta';
+
+        const name = document.createElement('span');
+        name.className = 'rec-name';
+        name.textContent = rec.name || '';
+        meta.appendChild(name);
+
+        if (rec.headline) {
+            const headline = document.createElement('span');
+            headline.className = 'rec-headline';
+            headline.textContent = rec.headline;
+            meta.appendChild(headline);
+        }
+
+        const sub = document.createElement('span');
+        sub.className = 'rec-sub';
+        sub.textContent = [rec.relationship, rec.date].filter(Boolean).join(' • ');
+        meta.appendChild(sub);
+
+        card.appendChild(meta);
+        container.appendChild(card);
+    });
 }
 
 function renderBuildLogs(projects, work) {
