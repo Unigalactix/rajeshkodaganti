@@ -112,26 +112,6 @@
       ]
     },
     {
-      "id": "coloros",
-      "name": "ColorOS",
-      "position": "User Tester (Freelance)",
-      "location": "India (Remote)",
-      "startDate": "2018-06",
-      "endDate": "2022-07",
-      "summary": "Tested ColorOS Beta and Alpha releases and provided structured feedback for mobile OS improvements.",
-      "technologies": [
-        "Mobile Testing",
-        "Android",
-        "Beta Testing",
-        "Bug Tracking",
-        "Quality Assurance"
-      ],
-      "highlights": [
-        "Conducted user testing for ColorOS Beta and Alpha versions (5.0 to 12.1)",
-        "Documented defects and proposed product improvements in collaboration with cross-functional teams"
-      ]
-    },
-    {
       "id": "pantech",
       "name": "Pantech ProEd Pvt Ltd",
       "position": "Student Intern",
@@ -1260,6 +1240,21 @@
       "date": "November 30, 2026",
       "relationship": "Worked with Rajesh on the same team",
       "text": "I had the pleasure of working with Rajesh on building an agentic AI assistant for a Microsoft account, where he served as a tech lead for the team. Rajesh quickly proved himself a deeply capable engineer and a thoughtful leader.\n\nTechnical strength. Rajesh has a rare combination of breadth and depth across the modern AI stack. He designed and built a sophisticated multi-agent system from scratch — a crew of specialized agents handling search, planning, and research workflows for a complex enterprise account. The architecture was well-conceived: clear separation of concerns, sensible fallbacks, and careful attention to how the agents would behave in production. Beyond the multi-agent design, Rajesh had a strong grasp of LLM evaluation, prompt engineering, and the practical details that make the difference between a demo and a system real customers can rely on.\n\nLeadership and collaboration. As tech lead, Rajesh set the technical direction for the team and did so with clarity and generosity. He ran design reviews that raised the quality bar without slowing things down, and he was the person others turned to when a hard problem showed up. He communicated well with stakeholders — translating ambiguous product requirements into concrete technical solutions. He listened carefully, asked the right questions, and pushed back constructively when a simpler or safer path existed. His code reviews were thorough and educational; junior engineers on the team grew noticeably under his mentorship.\n\nReliability. Rajesh consistently delivered. In a fast-moving engagement with shifting priorities, he was the engineer I could count on to turn a vague brief into a working system, test it properly, and flag risks early. He took ownership end-to-end — from architecture through deployment and iteration based on user feedback — and treated production quality as a first-class concern.\n\nWhat sets Rajesh apart is not any single skill, but the combination: he can design a complex agentic system, lead a team through building it, and still stay close enough to the details to catch problems early. He would be a valuable contributor to any team or project requiring thoughtful engineering"
+    }
+  ],
+  "volunteering": [
+    {
+      "id": "coloros",
+      "name": "ColorOS",
+      "role": "User Tester (Freelance)",
+      "location": "India (Remote)",
+      "startDate": "2018-06",
+      "endDate": "2022-07",
+      "summary": "Tested ColorOS Beta and Alpha releases and provided structured feedback for mobile OS improvements.",
+      "highlights": [
+        "Conducted user testing for ColorOS Beta and Alpha versions (5.0 to 12.1)",
+        "Documented defects and proposed product improvements in collaboration with cross-functional teams"
+      ]
     }
   ]
 }

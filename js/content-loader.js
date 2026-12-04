@@ -7,6 +7,7 @@ document.addEventListener('DOMContentLoaded', () => {
             renderAbout(data.basics, data.skills);
             renderSkills(data.skills);
             renderExperience(data.work);
+            renderVolunteering(data.volunteering);
             renderProjects(data.projects);
             renderCertifications(data.certificates);
             renderRecommendations(data.recommendations);
@@ -340,6 +341,35 @@ function getCaseStudyCopy(project) {
         approach: second,
         impact: third || first
     };
+}
+
+function renderVolunteering(volunteering) {
+    const container = document.getElementById('volunteering-grid');
+    if (!container || !Array.isArray(volunteering)) return;
+
+    container.innerHTML = '';
+    volunteering.forEach((item, index) => {
+        const card = document.createElement('article');
+        card.className = 'browser-card';
+
+        const highlights = Array.isArray(item.highlights)
+            ? `<ul>${item.highlights.map(h => `<li>${h}</li>`).join('')}</ul>`
+            : '';
+
+        card.innerHTML = `
+            <div class="browser-header" aria-hidden="true">
+                <span>Volunteering / ${String(index + 1).padStart(2, '0')}</span>
+                <span class="status-chip stable">Volunteer</span>
+            </div>
+            <div class="browser-content">
+                <span class="card-role">${item.role}</span>
+                <h3>${item.name}</h3>
+                <span class="card-date">${formatPeriod(item.startDate, item.endDate)}${item.location ? ` • ${item.location}` : ''}</span>
+                <p>${item.summary}</p>
+                ${highlights}
+            </div>`;
+        container.appendChild(card);
+    });
 }
 
 function renderRecommendations(recommendations) {
