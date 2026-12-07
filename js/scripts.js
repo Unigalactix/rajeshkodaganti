@@ -169,8 +169,8 @@ function initStaticAccessibility() {
 }
 
 function initLazyCreativeLab() {
-    loadFeatureOnDemand('gamesButton', 'js/multi-games.js?v=6', 'initMultiGames');
-    loadFeatureOnDemand('techGamesButton', 'js/tech-games.js?v=6', 'initTechGames');
+    // Tech Quiz and Arcade moved to Board Games (2026-12-06); the
+    // Playground buttons are plain links now, nothing to lazy-load.
 }
 
 function loadFeatureOnDemand(buttonId, src, initializerName) {
