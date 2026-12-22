@@ -195,8 +195,7 @@
         "SQL",
         "R",
         "C",
-        "Embedded C",
-        "HTML"
+        "Embedded C"
       ]
     },
     {
@@ -209,7 +208,8 @@
         "Event-Driven Architecture",
         "ETL & Data Pipelines",
         "Git/GitHub",
-        "Testing & Troubleshooting"
+        "Testing & Troubleshooting",
+        "HTML"
       ]
     },
     {
@@ -254,7 +254,7 @@
       "endDate": "Present",
       "featured": true,
       "visualType": "architecture",
-      "description": "A six-phase outage-management system that automates incident ingestion, enrichment, classification, validation, escalation, and reporting for Microsoft Identity LiveSite operations.",
+      "description": "A six-phase outage-management system automating incident ingestion, enrichment, classification, validation, escalation, and reporting for Sev 0-2 incidents across 70+ Microsoft Identity services.",
       "problem": "Severity 0-2 incident review required coordinated processing across more than 70 services, multiple data sources, DRI workflows, and operational reports.",
       "approach": "Built event-driven Python Azure Functions and KQL workflows, added Azure OpenAI classification, automated Logic Apps escalation, and provisioned secure infrastructure with Bicep and managed identity.",
       "impact": "Delivered a production-oriented workflow supporting Severity 0-2 incidents across 70+ Microsoft Identity services with automated reporting and operational runbooks.",
@@ -282,9 +282,9 @@
         "Knowledge-transfer documentation"
       ],
       "highlights": [
-        "Implemented six phases covering incident ingestion, enrichment, classification, validation, escalation, and reporting.",
         "Integrated Azure OpenAI for root-cause and recurring-pattern classification.",
-        "Automated DRI notifications and generated Excel and Word reports for incident review.",
+        "Implemented six phases covering incident ingestion, enrichment, classification, validation, escalation, and reporting on Azure Functions, Service Bus, and Logic Apps.",
+        "In production for Sev 0-2 incident handling across 70+ Identity services: automated DRI notifications, escalations, and standardized Excel and Word incident-review reports replace manual chasing.",
         "Provisioned Key Vault, Blob Storage, Service Bus, Application Insights, and Entra ID integrations through Bicep."
       ],
       "keywords": [
@@ -294,7 +294,8 @@
         "Azure OpenAI",
         "Logic Apps",
         "Bicep"
-      ]
+      ],
+      "status": "Live / Production"
     },
     {
       "id": "jobpilot",
@@ -311,7 +312,7 @@
       "highlights": [
         "Aggregates job listings from Adzuna, JSearch, and USAJobs into a single search experience.",
         "Static site generated with Python and hosted on GitHub Pages, paired with a thin Cloudflare Worker proxy to eliminate a traditional backend database.",
-        "Zero-trust, client-side security model: Anthropic API keys and user resumes are encrypted with AES-GCM and stored via direct Google Drive integration for complete user privacy."
+        "Live at jobspilot.site with a zero-trust design: Anthropic API keys and user resumes are AES-GCM-encrypted client-side and stored in the user's own Google Drive, so there is no backend database to run, pay for, or breach."
       ],
       "keywords": [
         "JavaScript",
@@ -322,11 +323,12 @@
         "AES-GCM"
       ],
       "github": "https://github.com/vangipuraputarunsailesh/jobpilot",
-      "url": "https://jobspilot.site/"
+      "url": "https://jobspilot.site/",
+      "status": "Live"
     },
     {
       "id": "sentinel",
-      "name": "🛡️ Sentinel: Autonomous DevOps Orchestrator [WIP]",
+      "name": "🛡️ Sentinel: Autonomous DevOps Orchestrator",
       "startDate": "2025-11",
       "endDate": "Present",
       "featured": true,
@@ -338,7 +340,7 @@
       "highlights": [
         "Autonomous polling that scans Jira boards every 30 seconds for new tickets.",
         "AI-powered implementation using Azure OpenAI and GitHub Copilot to analyze repository structures and generate context-aware code fixes.",
-        "Automated PR management: creates feature branches, triggers Copilot, and manages the approval/merge flow once CI/CD checks pass.",
+        "Automated PR management with CI/CD-gated merges; v3.1.0 security hardening merged with 116/116 tests passing, live rollout in progress.",
         "Multi-tenant architecture with per-user GitHub OAuth so actions run securely under individual user contexts.",
         "Model Context Protocol (MCP) server lets AI agents like Claude or VS Code Copilot interact directly with the orchestration tools."
       ],

@@ -202,8 +202,9 @@ function renderProjects(projects) {
         const header = document.createElement('div');
         header.className = 'browser-header';
         const isRunning = String(project.endDate || '').toLowerCase() === 'present' || /\[wip\]/i.test(project.name || '');
-        const statusClass = isRunning ? 'running' : (project.github ? 'stable' : 'experimental');
-        const statusLabel = isRunning ? 'In progress' : 'Completed';
+        const statusLabel = project.status || (isRunning ? 'In progress' : 'Completed');
+        const statusClass = /live/i.test(statusLabel) ? 'stable'
+            : (isRunning ? 'running' : (project.github ? 'stable' : 'experimental'));
         header.innerHTML = `
             <span>Mission / ${String(index + 1).padStart(2, '0')}</span>
             <span class="status-chip ${statusClass}">${statusLabel}</span>

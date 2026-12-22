@@ -200,7 +200,7 @@ header {
 .star-one { top: 15%; left: 12%; }
 .star-two { bottom: 22%; right: 16%; font-size: 18px; color: #bcacd9; }
 .scene-coordinate { position: absolute; top: 1%; left: 8%; font-size: 0.55rem; letter-spacing: 0.2em; color: var(--text-muted); }
-.scene-caption { position: absolute; bottom: 1%; width: 100%; text-align: center; font-family: var(--font-display); font-size: 0.88rem; color: #cbb9d9; letter-spacing: 0.07em; }
+.scene-caption { position: absolute; bottom: 1%; left: 0; width: 100%; padding: 0 16px; box-sizing: border-box; text-align: center; font-family: var(--font-display); font-size: 0.88rem; color: #cbb9d9; letter-spacing: 0.07em; }
 .explorer-card {
     display: flex;
     align-items: center;
