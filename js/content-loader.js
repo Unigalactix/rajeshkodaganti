@@ -524,6 +524,23 @@ function renderCertifications(certs) {
         'Anthropic': 'fa-code'
     };
 
+    // Official issuer logos in brand color, shown on a white tile like LinkedIn.
+    const ISSUER_LOGOS = {
+        'Microsoft': 'assets/logos/microsoft.svg',
+        'GitHub': 'assets/logos/github.svg',
+        'Anthropic': 'assets/logos/anthropic.svg',
+        'MongoDB': 'assets/logos/mongodb.svg',
+        'LangChain': 'assets/logos/langchain.svg',
+        'Snowflake': 'assets/logos/snowflake.svg',
+        'Ubuntu': 'assets/logos/ubuntu.svg',
+        'Canonical': 'assets/logos/ubuntu.svg',
+        'Astronomer': 'assets/logos/astronomer.svg',
+        'Atlassian': 'assets/logos/atlassian.svg',
+        'Docker': 'assets/logos/docker.svg',
+        'Docker, Inc': 'assets/logos/docker.svg',
+        'United Nations University': 'assets/logos/unitednations.svg'
+    };
+
     const ordered = certs.filter(cert => cert.source !== 'linkedIn');
 
     ordered.forEach((cert, index) => {
@@ -539,8 +556,24 @@ function renderCertifications(certs) {
         const icon = document.createElement('div');
         icon.className = 'cert-icon';
 
-        const issuerIcon = ISSUER_ICONS[cert.issuer] || 'fa-certificate';
-        icon.innerHTML = `<i class="fa ${issuerIcon}" aria-hidden="true"></i>`;
+        const issuerLogo = ISSUER_LOGOS[cert.issuer];
+        if (issuerLogo) {
+            icon.classList.add('has-logo');
+            const img = document.createElement('img');
+            img.className = 'cert-logo';
+            img.src = issuerLogo;
+            img.alt = `${cert.issuer} logo`;
+            img.loading = 'lazy';
+            img.onerror = () => {
+                icon.classList.remove('has-logo');
+                const issuerIcon = ISSUER_ICONS[cert.issuer] || 'fa-certificate';
+                icon.innerHTML = `<i class="fa ${issuerIcon}" aria-hidden="true"></i>`;
+            };
+            icon.appendChild(img);
+        } else {
+            const issuerIcon = ISSUER_ICONS[cert.issuer] || 'fa-certificate';
+            icon.innerHTML = `<i class="fa ${issuerIcon}" aria-hidden="true"></i>`;
+        }
 
         const content = document.createElement('div');
         content.className = 'cert-content';

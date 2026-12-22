@@ -2903,7 +2903,10 @@ body.is-touch .cursor-glow {
 
 .cert-icon.has-logo {
     background: #fff;
-    padding: 6px;
+    padding: 7px;
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
     box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
 }
 
