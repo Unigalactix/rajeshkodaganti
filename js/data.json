@@ -475,37 +475,43 @@
       "name": "Building AI Agents",
       "issuer": "MongoDB",
       "date": "Nov 2026",
-      "source": "nonLinkedIn"
+      "source": "nonLinkedIn",
+      "url": "https://www.credly.com/badges/cbea1a63-8d7d-4cef-9655-57eb53892e24"
     },
     {
       "name": "LangSmith Fleet",
       "issuer": "LangChain",
       "date": "Nov 2026",
-      "source": "nonLinkedIn"
+      "source": "nonLinkedIn",
+      "url": "https://academy.langchain.com/certificates/c1pmldrarj"
     },
     {
       "name": "Quickstart: LangChain Essentials",
       "issuer": "LangChain",
       "date": "Nov 2026",
-      "source": "nonLinkedIn"
+      "source": "nonLinkedIn",
+      "url": "https://academy.langchain.com/certificates/fufnrxsoyq"
     },
     {
       "name": "Claude Platform 101",
       "issuer": "Anthropic",
       "date": "Nov 2026",
-      "source": "nonLinkedIn"
+      "source": "nonLinkedIn",
+      "url": "https://academy.claude.com/verify/e24516757f4b9fedc9c4c9ab1eee9ed0"
     },
     {
       "name": "Claude for people in human-agent teams",
       "issuer": "Anthropic",
       "date": "Nov 2026",
-      "source": "nonLinkedIn"
+      "source": "nonLinkedIn",
+      "url": "https://academy.claude.com/verify/bb8069edb015c55773e73b512a97a565"
     },
     {
       "name": "Ubuntu Linux Professional Certificate",
       "issuer": "Ubuntu",
       "date": "Oct 2026",
-      "source": "nonLinkedIn"
+      "source": "nonLinkedIn",
+      "url": "https://www.linkedin.com/learning/certificates/b9d4fa4c6d10bb118297b59e032019433f0932f94dc11e20a0e855475b2c8b77/"
     },
     {
       "name": "Ubuntu Operating System Basics",
