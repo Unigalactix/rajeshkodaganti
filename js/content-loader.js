@@ -421,6 +421,16 @@ function renderRecommendations(recommendations) {
         sub.textContent = [rec.relationship, rec.date].filter(Boolean).join(' • ');
         meta.appendChild(sub);
 
+        if (rec.url) {
+            const link = document.createElement('a');
+            link.href = rec.url;
+            link.target = '_blank';
+            link.rel = 'noopener noreferrer';
+            link.className = 'cert-link rec-verify';
+            link.innerHTML = '<i class="fa fa-linkedin-square" aria-hidden="true"></i> Verify on LinkedIn';
+            meta.appendChild(link);
+        }
+
         card.appendChild(meta);
         container.appendChild(card);
     });
