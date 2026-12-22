@@ -378,6 +378,66 @@
       "status": "Live / In Production"
     },
     {
+      "id": "agentops-copilot",
+      "name": "AgentOps Copilot: Multi-Agent Incident Response",
+      "startDate": "2026-12",
+      "endDate": "Present",
+      "visualType": "architecture",
+      "description": "A multi-agent incident copilot that triages outages, matches symptoms to runbooks, and drafts stakeholder updates behind a human-approval gate, with governed tools, span tracing, and a golden-scenario eval suite. Built on the patterns from the Microsoft Agentic AI Business Solutions Architect Expert and Azure AI Apps and Agents Developer Associate (AI-103) certifications.",
+      "problem": "Single mega-prompt agents are hard to govern, evaluate, and debug during live incidents, and customer-facing updates must never go out without human approval.",
+      "approach": "An orchestrator routes incidents through triage, root-cause, and comms specialist agents; every action goes through a tool registry with MCP-style schemas and input validation; each step emits trace spans; the LLM backend is pluggable (offline deterministic by default, Azure OpenAI via environment variables).",
+      "impact": "Open-source and runnable with zero API keys: demo incidents, unit tests, and golden-scenario evals all pass in CI, proving priority routing, runbook matching, and the approval gate on every push.",
+      "highlights": [
+        "Orchestrator + specialist agents with narrow, testable contracts",
+        "Governed tool registry with MCP-style JSON schemas and call logging",
+        "Human-approval gate on all customer-facing comms drafts",
+        "Span tracing as JSON Lines for observability",
+        "Golden-scenario eval harness runnable in CI without cloud accounts",
+        "Azure OpenAI backend behind a clean abstraction (AI-103 pattern)"
+      ],
+      "keywords": [
+        "Agentic AI",
+        "Multi-Agent Systems",
+        "Azure OpenAI",
+        "MCP",
+        "Python",
+        "Evals",
+        "Observability",
+        "Human-in-the-Loop"
+      ],
+      "github": "https://github.com/Unigalactix/agentops-Muse",
+      "status": "Live"
+    },
+    {
+      "id": "copilot-review-agent",
+      "name": "Copilot Review Agent: Guardrail-First PR Review",
+      "startDate": "2026-12",
+      "endDate": "Present",
+      "visualType": "architecture",
+      "description": "A pull-request review agent that runs deterministic guardrail checks (leaked secrets, oversized changes, missing tests) before any LLM is involved, then generates grounded Copilot-style review prompts for design feedback. Ships as a CLI, a GitHub Action, and an MCP tool server. Built on the GitHub Copilot (GH-300) certification skill set.",
+      "problem": "LLM reviewers are strong at design questions but unreliable at exact-match problems like leaked API keys, and ungrounded review prompts produce generic feedback.",
+      "approach": "Split the work: fast explainable rules catch secrets, change-size, and test gaps; a prompt builder grounds Copilot in the actual diff with a role, automated findings, and a constrained output format; both layers are exposed as MCP tools for Copilot agent mode.",
+      "impact": "Open-source with unit tests and CI; the bundled GitHub Action posts the review report as a PR comment and fails the job when a leaked secret is detected.",
+      "highlights": [
+        "Deterministic secret scanning (AWS/GitHub/API keys, private keys, hardcoded credentials)",
+        "Missing-test and oversized-change detection on parsed unified diffs",
+        "Copilot-style prompt engineering: role, grounding, output contract, context budgeting",
+        "MCP tool server (review_diff, scan_secrets, build_review_prompt) for agent workflows",
+        "GitHub Action that comments on PRs and gates merges on blockers"
+      ],
+      "keywords": [
+        "GitHub Copilot",
+        "Prompt Engineering",
+        "MCP",
+        "Python",
+        "GitHub Actions",
+        "Code Review",
+        "Responsible AI"
+      ],
+      "github": "https://github.com/Unigalactix/copilot-review-agent",
+      "status": "Live"
+    },
+    {
       "name": "Image Denoising using Deep Learning",
       "startDate": "2024-12",
       "endDate": "2025-05",
