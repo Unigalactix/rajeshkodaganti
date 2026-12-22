@@ -457,19 +457,25 @@
       "name": "Microsoft Certified: Agentic AI Business Solutions Architect Expert",
       "issuer": "Microsoft",
       "date": "Dec 2026",
-      "source": "nonLinkedIn"
+      "source": "nonLinkedIn",
+      "url": "https://learn.microsoft.com/api/credentials/share/en-us/RajeshKodaganti/760E425CD8DEEA7F?sharingId=3FB9837E0B42F855",
+      "credentialId": "760E425CD8DEEA7F"
     },
     {
       "name": "Microsoft Certified: Azure AI Apps and Agents Developer Associate",
       "issuer": "Microsoft",
       "date": "Dec 2026",
-      "source": "nonLinkedIn"
+      "source": "nonLinkedIn",
+      "url": "https://learn.microsoft.com/api/credentials/share/en-us/RajeshKodaganti/E9C7433ACD16842F?sharingId=3FB9837E0B42F855",
+      "credentialId": "E9C7433ACD16842F"
     },
     {
       "name": "GitHub Copilot",
       "issuer": "Microsoft",
       "date": "Dec 2026",
-      "source": "nonLinkedIn"
+      "source": "nonLinkedIn",
+      "url": "https://learn.microsoft.com/api/credentials/share/en-us/RajeshKodaganti/8C6230F65DF15FB2?sharingId=3FB9837E0B42F855",
+      "credentialId": "8C6230F65DF15FB2"
     },
     {
       "name": "Building AI Agents",
@@ -517,25 +523,29 @@
       "name": "Ubuntu Operating System Basics",
       "issuer": "Ubuntu",
       "date": "Oct 2026",
-      "source": "nonLinkedIn"
+      "source": "nonLinkedIn",
+      "url": "https://www.linkedin.com/learning/certificates/d371c22a20f67a5342855e980edbcbb4f1892597398a423541d38cf2881a23fa"
     },
     {
       "name": "Building Generative AI Apps by Talking to Your Data",
       "issuer": "Snowflake",
       "date": "Oct 2026",
-      "source": "nonLinkedIn"
+      "source": "nonLinkedIn",
+      "url": "https://www.linkedin.com/learning/certificates/6b9192311c734ecf840de15824c6f447c0b57000a52852e4753455da9bf8b091/"
     },
     {
       "name": "Introduction to Generative AI for the Data Analyst",
       "issuer": "Snowflake",
       "date": "Oct 2026",
-      "source": "nonLinkedIn"
+      "source": "nonLinkedIn",
+      "url": "https://www.linkedin.com/learning/certificates/e46a13822e7c2fea9beb35ad621900c1cdee3fbf0993b1db905751f6770d41a3/"
     },
     {
       "name": "Introduction to Snowflake for Developers and Data Professionals",
       "issuer": "Snowflake",
       "date": "Oct 2026",
-      "source": "nonLinkedIn"
+      "source": "nonLinkedIn",
+      "url": "https://www.linkedin.com/learning/certificates/1e81f5ae1353bc4e44cff5e287d991b84d7877b23e5d04a7b7fb4f905308bf53"
     },
     {
       "name": "Learning Linux Command Line",
