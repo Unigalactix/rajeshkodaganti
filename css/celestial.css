@@ -282,8 +282,9 @@ header {
 .map-sub { fill: var(--text-secondary); }
 .node-dot, .flow-dot { fill: var(--accent-green); }
 .flow-path { stroke: url(#flowGrad); }
-#projects-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
-.project-card { min-height: 0; }
+#projects-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; align-items: stretch; }
+.project-card { min-height: 0; margin-bottom: 0; }
+.project-card .browser-content { padding: 1.25rem; }
 .case-kicker { color: var(--accent-purple); font-size: 0.63rem; letter-spacing: 0.12em; }
 .case-row { border-bottom-color: var(--border-subtle); }
 .case-row strong { color: var(--accent-blue); font-size: 0.67rem; letter-spacing: 0.07em; }

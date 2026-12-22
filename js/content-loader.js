@@ -12,7 +12,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    fetch('js/data.json')
+    fetch('js/data.json', { cache: 'no-cache' })
         .then(response => response.json())
         .then(data => {
             window.PORTFOLIO_DATA = data;
