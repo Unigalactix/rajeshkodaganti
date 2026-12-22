@@ -454,6 +454,24 @@
   ],
   "certificates": [
     {
+      "name": "Microsoft Certified: Agentic AI Business Solutions Architect Expert",
+      "issuer": "Microsoft",
+      "date": "Dec 2026",
+      "source": "nonLinkedIn"
+    },
+    {
+      "name": "Microsoft Certified: Azure AI Apps and Agents Developer Associate",
+      "issuer": "Microsoft",
+      "date": "Dec 2026",
+      "source": "nonLinkedIn"
+    },
+    {
+      "name": "GitHub Copilot",
+      "issuer": "Microsoft",
+      "date": "Dec 2026",
+      "source": "nonLinkedIn"
+    },
+    {
       "name": "Building AI Agents",
       "issuer": "MongoDB",
       "date": "Nov 2026",
