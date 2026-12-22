@@ -374,7 +374,8 @@
         "Python",
         "FastAPI",
         "API Testing"
-      ]
+      ],
+      "status": "Live / In Production"
     },
     {
       "name": "Image Denoising using Deep Learning",
