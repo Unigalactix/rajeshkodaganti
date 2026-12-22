@@ -2917,6 +2917,16 @@ body.is-touch .cursor-glow {
     border-radius: 4px;
 }
 
+.cert-icon.has-logo.dark-tile {
+    background: transparent;
+    padding: 0;
+    box-shadow: none;
+}
+
+.cert-icon.has-logo.dark-tile .cert-logo {
+    border-radius: 10px;
+}
+
 .cert-content h4 {
     margin: 0 0 0.3rem 0;
     font-size: 1rem;

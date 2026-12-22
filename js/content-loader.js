@@ -559,6 +559,10 @@ function renderCertifications(certs) {
         const issuerLogo = ISSUER_LOGOS[cert.issuer];
         if (issuerLogo) {
             icon.classList.add('has-logo');
+            // These logo files carry their own dark tile background (as on LinkedIn).
+            if (cert.issuer === 'MongoDB' || cert.issuer === 'LangChain') {
+                icon.classList.add('dark-tile');
+            }
             const img = document.createElement('img');
             img.className = 'cert-logo';
             img.src = issuerLogo;
